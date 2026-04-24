@@ -13,6 +13,7 @@ def main():
         device="cuda",
         output_dir="./output",
         progress_bar="tqdm",
+        resume="./output/last.ckpt"
     )
 
 
